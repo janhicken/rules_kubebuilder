@@ -3,11 +3,14 @@ set -o errexit
 set -o nounset
 set -o pipefail
 
+readonly OLDPATH=$PATH
+
 # ╔════════════════════════════════════════════════════════════════════════════╗
 # ║                             Template Variables                             ║
 # ╚════════════════════════════════════════════════════════════════════════════╝
 
-readonly PATH=%PATH%
+# shellcheck disable=SC2123
+PATH=%PATH%
 export GODEBUG=',execerrdot=0' # allow relative PATH lookups
 
 readonly -a image_archives=%image_archives%
@@ -64,7 +67,8 @@ if [[ -n "${cluster_exists:-}" ]]; then
 else
 	printf 'Creating new kind cluster with config:\n'
 	yq --prettyPrint "$final_kind_config_file"
-	kind create cluster --config "$final_kind_config_file"
+	# The `docker` commands run by `kind create cluster` might require credentials helpers in $PATH.
+	PATH="$PATH:$OLDPATH" kind create cluster --config "$final_kind_config_file"
 fi
 
 declare -a import_jobs
