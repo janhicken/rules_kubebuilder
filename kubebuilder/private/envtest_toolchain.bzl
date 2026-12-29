@@ -49,24 +49,6 @@ ENVTEST_PLATFORMS = {
 }
 
 ENVTEST_VERSIONS = {
-    "1.34.0": {
-        "darwin_amd64": "sha512-6S5BoYPoUE03Y71UhkGBZ85PYgRVbTpTx6vC5TjaY525QPihdkAw2L1cVljLw+yjXhwXSSkLdPwWU9puUX/JlQ==",
-        "darwin_arm64": "sha512-uEHl/6NRsuoXSAk7YSvGPiOjY2LJAwTOxJjx7inChYtjwUYBKlYvOdkgMdumioGaOB1xw0i1Z8nemGwGnt/OBA==",
-        "linux_amd64": "sha512-RFtN1UOWN0SSX//VIlQT2FKCFEKyRNtxAFerw6mM9aHhOaQ7S5eUkBA2Chmo/6tJcduX2rpg1y3fHMJgy/44RA==",
-        "linux_arm64": "sha512-BvO3KxM1lfRjhJ2M3nw2MH4uUeFwm97RZZaUwb05SR0xM9U00zp8ON8RNsMU0eGtSDaExRnAaU9QW3A+0uRO+Q==",
-        "linux_ppc64le": "sha512-U97krbcIsomNQJcykGk0UiGFiOeEhhPpFNQg0zqVD21ruL/MO4eck54pVSAtSq5WddgBvNyzOxpADQwJC82rAg==",
-        "linux_s390x": "sha512-TbqG1KOeGpUG2w39Vij8Lx7ViiDdWizdNB0cRfEvLFLRwQM2R/4prXf4KuIlCFvRGY0nPCnO4uts69Yt41IS2A==",
-        "windows_amd64": "sha512-yM7YP8bQbS5gknsIBhQqhpfcL9PSJeMzdrZdmRNE0JDeFqh6QORJwpJs/Q4ZgaNQXzpTTdtxkPXSbQV2XWozzg==",
-    },
-    "1.34.1": {
-        "darwin_amd64": "sha512-2eBGTcFwjDarQRR7XjZMi44gHq/BTCmdy+WOvqqCxlG46DRkcWepUd7YxtCMYWqtuuFnOlR0P5yPoVonjHjAwA==",
-        "darwin_arm64": "sha512-Q9fBC3QQDSAETffHO+A+JvgkOpy3wdMDXlge57sMf/yvdZueGCGGtbsvR9FgiDVBTKRDGBoC2ey2yc8EtD44CQ==",
-        "linux_amd64": "sha512-xefCN64YqMZdDfEhS4ZOzRmqn/TxOD29R3wgJUbXeMD3Tv4VdQ7Dj1fY3ia6F81i9AREbN08l1OZpdRYneNc3Q==",
-        "linux_arm64": "sha512-vxPSRWGD5m0ITijhye7WpAj7d6BtjR/QRhp9m8DJC2PSnqZ4cLKPgNH5kqywJgB9b0OYd1PIWcgdani8HKLJAw==",
-        "linux_ppc64le": "sha512-wDF4Uyyv9RyY8j9kdEiJQQ/CAg67pBPGE+VEnqCJWG4CnuqHiayLXd8qlrvLv2vOf48+30UtPqik8WzJjbMD5w==",
-        "linux_s390x": "sha512-Iiu8Of7XJqMeqJu7tnhF5Y/tSspaMAle7cJSPpKNKVFEWRl3auEuCO3dy8SJdwtT/0hRI3VyF20J5y9ujeHrCQ==",
-        "windows_amd64": "sha512-VL++KWCgpHpMJsD/WiKxsMccsDxIYI9ozdF//DavTnBHn8eyJItcWoKGWmKkc8xGvm+4MLbqu/XjAccVT98rCw==",
-    },
     "1.35.0": {
         "darwin_amd64": "sha512-/MxYO6bTIsiKjFb3h2CQp61jRgBGpLyuQUCTsjzminXxcsp0hLfHR1twdlfspRCKitP9heG09wpsmcovItvWsg==",
         "darwin_arm64": "sha512-u10Ls5dZVjMbCqDAOZVbTE3GxcKI5a82k2TH0vvqwRoCUifauxJ1aQgLJZ3Sm2l8x3+ner0nriZyHdsj6O4GEw==",

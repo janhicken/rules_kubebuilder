@@ -46,22 +46,12 @@ CONTROLLER_GEN_PLATFORMS = {
 }
 
 KUBERNETES_VERSION_MAPPING = {
-    "1.34": "0.19.0",
     "1.35": "0.20.1",
     "1.36": "0.21.0",
     "1.37": "0.22.0",
 }
 
 CONTROLLER_GEN_VERSIONS = {
-    "0.19.0": {
-        "darwin-amd64": "sha384-RWp3N0j++AFWbkpocYTXAIcvcFZ4M52rJNrGytiL5UKuSqyxmIiszxnHvJrKX/np",
-        "darwin-arm64": "sha384-iQSDVVU9iiUeDlW1E0gi+EweyZKcCXVO3ABkmvpn7GLRPTmqwMEHILl6eLrwAoA6",
-        "linux-amd64": "sha384-PmbZLpovXiraxmmokhNoZ9XITn2eYqSs2u8erFzq4eX8BJsA+QbBaETREuYP+15+",
-        "linux-arm64": "sha384-GlPisQ9VwsIdZ4hqLSjl+fMRTJm+faUPgTWyyTPa5DNg7nCL1rDDVORn2/esluqG",
-        "linux-ppc64le": "sha384-r50zeAnuCqCB8VgGy7i0LtxxzTSgNlA9lsayxcmNIV+5LMnuP3gqt9TgBHVxw0vz",
-        "linux-s390x": "sha384-vj0KJQB16WsN/FcP9zyX8ucIzus8atuv2jRGnVD7a48BukGzfXMoxtHkF6QiYZBN",
-        "windows-amd64": "sha384-J6ZjXXWtWleEGCokfJc9/JuaDNK/eMdkzeK/rQWvxYqxvwrTjJoBoPjmT3nl0w8C",
-    },
     "0.20.1": {
         "darwin-amd64": "sha384-rDXgY8UfdeqJy+k0Kh83urGNHohi92Apj7TrzYSqmxlYp7TnDhT+qq7cgk418v1n",
         "darwin-arm64": "sha384-MId/MpDmEHcjtLoNFVTrOVfScnNaSsjUa9BevccV/0BEw+QoA1ORf/rySDoC0YEq",
