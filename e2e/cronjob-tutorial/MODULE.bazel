@@ -8,7 +8,7 @@ bazel_dep(name = "bazel_lib", version = "3.1.0")
 bazel_dep(name = "tar.bzl", version = "0.7.0")
 
 bazel_dep(name = "gazelle", version = "0.47.0", dev_dependency = True)
-bazel_dep(name = "platforms", version = "1.0.0", dev_dependency = True)
+bazel_dep(name = "platforms", version = "1.1.0", dev_dependency = True)
 
 # Include https://github.com/bazelbuild/rules_android/commit/913f7c05218a2faede0c09458f44eac07cecf42b
 # This is required for compatibility with Bazel 9.
