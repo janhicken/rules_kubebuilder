@@ -23,5 +23,5 @@ def envtest_test(name, envtest_repo = "@envtest", **kwargs):
                 for _ in native.package_name().split("/")
             ]) + "/$(rootpath %s)" % envtest,
         },
-        **kwargs
+        **kwargs,
     )

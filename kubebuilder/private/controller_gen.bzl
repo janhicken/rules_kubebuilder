@@ -240,7 +240,7 @@ def controller_gen_crds(
     go_path(
         name = go_path_name,
         deps = srcs,
-        **kwargs
+        **kwargs,
     )
 
     _controller_gen_crds(
@@ -252,7 +252,7 @@ def controller_gen_crds(
         header_file = header_file,
         max_description_length = max_description_length,
         year = year,
-        **kwargs
+        **kwargs,
     )
 
 def controller_gen_objects(
@@ -274,7 +274,7 @@ def controller_gen_objects(
     go_path(
         name = go_path_name,
         deps = srcs,
-        **kwargs
+        **kwargs,
     )
 
     _controller_gen_objects(
@@ -283,7 +283,7 @@ def controller_gen_objects(
         go_path = go_path_name,
         header_file = header_file,
         year = year,
-        **kwargs
+        **kwargs,
     )
 
 def controller_gen_rbac(
@@ -307,7 +307,7 @@ def controller_gen_rbac(
     go_path(
         name = go_path_name,
         deps = srcs,
-        **kwargs
+        **kwargs,
     )
 
     _controller_gen_rbac(
@@ -317,7 +317,7 @@ def controller_gen_rbac(
         header_file = header_file,
         year = year,
         role_name = role_name,
-        **kwargs
+        **kwargs,
     )
 
 def controller_gen_webhooks(
@@ -339,7 +339,7 @@ def controller_gen_webhooks(
     go_path(
         name = go_path_name,
         deps = srcs,
-        **kwargs
+        **kwargs,
     )
 
     _controller_gen_webhooks(
@@ -348,5 +348,5 @@ def controller_gen_webhooks(
         go_path = go_path_name,
         header_file = header_file,
         year = year,
-        **kwargs
+        **kwargs,
     )
